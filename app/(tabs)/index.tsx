@@ -278,7 +278,7 @@ export default function HomeScreen() {
 
                 {/* Verdict footer */}
                 <ThemedText style={styles.verdictFooter} numberOfLines={2}>
-                  Highest effective yield for "{query}"
+                  Highest effective yield for &quot;{query}&quot;
                 </ThemedText>
               </Animated.View>
             ) : hasSearched ? (
@@ -305,7 +305,7 @@ export default function HomeScreen() {
                     Enter a merchant or category above
                   </ThemedText>
                   <ThemedText style={styles.welcomeSubtext} numberOfLines={3}>
-                    We'll find the card with the highest effective yield from your portfolio.
+                    We&apos;ll find the card with the highest effective yield from your portfolio.
                   </ThemedText>
                 </View>
 
